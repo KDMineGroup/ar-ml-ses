@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources - SESMine | Mining Industry Insights & Knowledge</title>
+  <link rel="icon" type="image/png" href="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <style>
+    * { 
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, .premium-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #001a3d 0%, #003366 50%, #004d99 100%);
+    }
+
+    .resource-card {
+      background: white;
+      border-radius: 24px;
+      padding: 2rem;
+      border: 2px solid #e5e7eb;
+      transition: all 0.4s ease;
+      height: 100%;
+    }
+
+    .resource-card:hover {
+      border-color: #0080cc;
+      box-shadow: 0 20px 60px rgba(0, 128, 204, 0.2);
+      transform: translateY(-10px);
+    }
+
+    .article-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+
+    .article-card:hover {
+      border-color: #0080cc;
+      box-shadow: 0 15px 50px rgba(0, 128, 204, 0.15);
+      transform: translateY(-5px);
+    }
+
+    .article-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #003366 0%, #0080cc 100%);
+      color: white;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 40px rgba(0, 51, 102, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .icon-box {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      background: #e0f2fe;
+      color: #0369a1;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12">
+          <div>
+            <div class="text-xl font-black text-gray-900">SESMine 2.0</div>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="text-gray-700 hover:text-gray-900 font-semibold">Home</a>
+          <a href="ai-solutions.html" class="text-gray-700 hover:text-gray-900 font-semibold">AI Solutions</a>
+          <a href="enterprise.html" class="text-gray-700 hover:text-gray-900 font-semibold">Enterprise</a>
+          <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-semibold">Industries</a>
+          <a href="resources.html" class="text-blue-600 font-semibold">Resources</a>
+          <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-semibold">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient pt-32 pb-20 text-white">
+    <div class="max-w-7xl mx-auto px-6 text-center" data-aos="fade-up">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full mb-6">
+        <i class="fas fa-book-open"></i>
+        <span class="text-sm font-semibold">Knowledge & Insights</span>
+      </div>
+      <h1 class="text-6xl font-black mb-6 premium-heading">
+        Mining Industry
+        <span class="block bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+          Resources & Insights
+        </span>
+      </h1>
+      <p class="text-xl text-white/90 max-w-3xl mx-auto mb-8">
+        Explore our comprehensive library of case studies, whitepapers, webinars, and documentation to stay ahead in mining technology.
+      </p>
+      <div class="max-w-2xl mx-auto">
+        <div class="flex gap-2">
+          <input type="text" placeholder="Search resources..." class="flex-1 px-6 py-4 rounded-xl text-gray-900 font-semibold">
+          <button class="btn-primary">
+            <i class="fas fa-search"></i>
+            Search
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resource Categories -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Blog & Articles -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-box" style="background: linear-gradient(135deg, #003366, #0080cc);">
+            <i class="fas fa-newspaper text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Blog & Articles</h3>
+          <p class="text-gray-600 mb-6">
+            Latest insights, trends, and best practices in mining technology and AI implementation.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">150+</div>
+          <div class="text-sm text-gray-600 mb-6">Published Articles</div>
+          <a href="resources-blog.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            Browse Articles
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Case Studies -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-box" style="background: linear-gradient(135deg, #10b981, #059669);">
+            <i class="fas fa-file-alt text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Case Studies</h3>
+          <p class="text-gray-600 mb-6">
+            Real-world success stories from mining operations using SESMine solutions.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">75+</div>
+          <div class="text-sm text-gray-600 mb-6">Success Stories</div>
+          <a href="resources-case-studies.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            View Case Studies
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Whitepapers -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon-box" style="background: linear-gradient(135deg, #8b5cf6, #6366f1);">
+            <i class="fas fa-file-pdf text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Whitepapers</h3>
+          <p class="text-gray-600 mb-6">
+            In-depth technical papers on AI, automation, and mining technology innovations.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">45+</div>
+          <div class="text-sm text-gray-600 mb-6">Technical Papers</div>
+          <a href="resources-whitepapers.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            Download Papers
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Webinars & Events -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon-box" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+            <i class="fas fa-video text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Webinars & Events</h3>
+          <p class="text-gray-600 mb-6">
+            Live and on-demand webinars featuring industry experts and product demonstrations.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">100+</div>
+          <div class="text-sm text-gray-600 mb-6">Webinar Sessions</div>
+          <a href="resources-webinars.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            Watch Webinars
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Documentation -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-box" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+            <i class="fas fa-book text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Documentation</h3>
+          <p class="text-gray-600 mb-6">
+            Comprehensive technical documentation, API guides, and user manuals.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">500+</div>
+          <div class="text-sm text-gray-600 mb-6">Documentation Pages</div>
+          <a href="resources-documentation.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            View Docs
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- ROI Calculator -->
+        <div class="resource-card text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon-box" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">
+            <i class="fas fa-calculator text-4xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">ROI Calculator</h3>
+          <p class="text-gray-600 mb-6">
+            Calculate potential cost savings and ROI from implementing SESMine solutions.
+          </p>
+          <div class="text-3xl font-black text-blue-600 mb-2">Free</div>
+          <div class="text-sm text-gray-600 mb-6">Interactive Tool</div>
+          <a href="resources-roi-calculator.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+            Calculate ROI
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Articles -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">
+          Featured Articles
+        </h2>
+        <p class="text-xl text-gray-600">Latest insights from mining technology experts</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Article 1 -->
+        <div class="article-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://www.canadianminingjournal.com/wp-content/uploads/2025/03/AI-alwaysAI-Analytics-Dashboard.png" alt="AI in Mining" class="article-image">
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="tag">AI & ML</span>
+              <span class="text-sm text-gray-500">5 min read</span>
+            </div>
+            <h3 class="text-xl font-black text-gray-900 mb-3">
+              How AI is Transforming Predictive Maintenance in Mining
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Discover how leading mining companies are using AI to reduce downtime by 40% and save millions in maintenance costs.
+            </p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Jan 15, 2026</span>
+              <a href="#" class="text-blue-600 font-bold hover:text-blue-700">
+                Read More →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Article 2 -->
+        <div class="article-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://www.asme.org/getmedia/8942f70c-6dc1-488b-b1a4-c46b594437b4/Self-Driving-Mining-Trucks_hero.jpg.aspx?width=460&height=360&ext=.jpg" alt="Autonomous Mining" class="article-image">
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="tag">Autonomous</span>
+              <span class="text-sm text-gray-500">7 min read</span>
+            </div>
+            <h3 class="text-xl font-black text-gray-900 mb-3">
+              The Future of Autonomous Mining Operations
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Explore the latest advancements in autonomous haul trucks, drilling systems, and fleet management technology.
+            </p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Jan 12, 2026</span>
+              <a href="#" class="text-blue-600 font-bold hover:text-blue-700">
+                Read More →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Article 3 -->
+        <div class="article-card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://www.mining-technology.com/wp-content/uploads/sites/19/2023/09/shutterstock_2180945479.jpg" alt="ESG Mining" class="article-image">
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="tag">ESG</span>
+              <span class="text-sm text-gray-500">6 min read</span>
+            </div>
+            <h3 class="text-xl font-black text-gray-900 mb-3">
+              ESG Compliance: Carbon Tracking in Modern Mining
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Learn how blockchain-verified carbon tracking is helping mining companies meet sustainability goals.
+            </p>
+            <div class="flex items-center justify-between">
+              <span class="text-sm text-gray-500">Jan 10, 2026</span>
+              <a href="#" class="text-blue-600 font-bold hover:text-blue-700">
+                Read More →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-20">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="bg-gradient-to-r from-blue-600 to-cyan-600 rounded-3xl p-12 text-white text-center" data-aos="zoom-in">
+        <i class="fas fa-envelope text-6xl mb-6"></i>
+        <h2 class="text-4xl font-black mb-4 premium-heading">Stay Updated</h2>
+        <p class="text-xl mb-8">
+          Subscribe to our newsletter for the latest mining technology insights, case studies, and product updates.
+        </p>
+        <div class="max-w-md mx-auto flex gap-3">
+          <input type="email" placeholder="Enter your email" class="flex-1 px-6 py-4 rounded-xl text-gray-900 font-semibold">
+          <button class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all">
+            Subscribe
+          </button>
+        </div>
+        <p class="text-sm text-white/80 mt-4">
+          Join 10,000+ mining professionals. Unsubscribe anytime.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Downloads -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">
+          Popular Downloads
+        </h2>
+        <p class="text-xl text-gray-600">Most downloaded resources this month</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Download 1 -->
+        <div class="flex items-start gap-6 bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-700 rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fas fa-file-pdf text-3xl text-white"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-xl font-black text-gray-900 mb-2">
+              AI in Mining: Complete Implementation Guide
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              50-page comprehensive guide covering AI implementation strategies, ROI calculations, and best practices.
+            </p>
+            <button class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              <i class="fas fa-download"></i>
+              Download PDF (2.5 MB)
+            </button>
+          </div>
+        </div>
+
+        <!-- Download 2 -->
+        <div class="flex items-start gap-6 bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fas fa-file-pdf text-3xl text-white"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-xl font-black text-gray-900 mb-2">
+              Digital Twin Technology for Mining Operations
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Technical whitepaper exploring digital twin implementation, benefits, and real-world case studies.
+            </p>
+            <button class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              <i class="fas fa-download"></i>
+              Download PDF (3.2 MB)
+            </button>
+          </div>
+        </div>
+
+        <!-- Download 3 -->
+        <div class="flex items-start gap-6 bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-700 rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fas fa-file-pdf text-3xl text-white"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-xl font-black text-gray-900 mb-2">
+              ESG Reporting & Carbon Tracking Guide
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Complete guide to ESG compliance, carbon tracking methodologies, and automated reporting solutions.
+            </p>
+            <button class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              <i class="fas fa-download"></i>
+              Download PDF (1.8 MB)
+            </button>
+          </div>
+        </div>
+
+        <!-- Download 4 -->
+        <div class="flex items-start gap-6 bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-700 rounded-xl flex items-center justify-center flex-shrink-0">
+            <i class="fas fa-file-pdf text-3xl text-white"></i>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-xl font-black text-gray-900 mb-2">
+              Predictive Maintenance ROI Calculator
+            </h3>
+            <p class="text-gray-600 text-sm mb-4">
+              Interactive Excel calculator to estimate cost savings and ROI from predictive maintenance implementation.
+            </p>
+            <button class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              <i class="fas fa-download"></i>
+              Download Excel (450 KB)
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-r from-blue-600 to-cyan-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center" data-aos="zoom-in">
+      <h2 class="text-5xl font-black mb-6 premium-heading">Need Custom Resources?</h2>
+      <p class="text-xl mb-8">Our team can create tailored content for your specific mining operation</p>
+      <button class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg" onclick="window.location.href='contact.html'">
+        <i class="fas fa-phone mr-2"></i>
+        Contact Our Team
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12 mb-4">
+          <p class="text-gray-400">Mining intelligence platform with comprehensive resources.</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="resources-blog.html" class="hover:text-white">Blog</a></li>
+            <li><a href="resources-case-studies.html" class="hover:text-white">Case Studies</a></li>
+            <li><a href="resources-whitepapers.html" class="hover:text-white">Whitepapers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about.html" class="hover:text-white">About</a></li>
+            <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+        <p>&copy; 2026 SESMine Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SESMine Pricing - Choose Your Perfect Plan</title>
+  <link rel="icon" type="image/png" href="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <style>
+    * { 
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, .premium-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(0, 51, 102, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #001a3d 0%, #003366 50%, #004d99 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card {
+      background: white;
+      border-radius: 24px;
+      padding: 2.5rem;
+      border: 2px solid #e5e7eb;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pricing-card.featured {
+      border-color: #0080cc;
+      box-shadow: 0 20px 60px rgba(0, 128, 204, 0.2);
+      transform: scale(1.05);
+    }
+
+    .pricing-card:hover {
+      border-color: #0080cc;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+      transform: translateY(-10px);
+    }
+
+    .pricing-card.featured:hover {
+      transform: scale(1.08) translateY(-10px);
+    }
+
+    .featured-badge {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: linear-gradient(135deg, #0080cc, #00bfff);
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #003366 0%, #0080cc 100%);
+      color: white;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 40px rgba(0, 51, 102, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: white;
+      color: #003366;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border-radius: 12px;
+      border: 2px solid #003366;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+    }
+
+    .btn-secondary:hover {
+      background: #003366;
+      color: white;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+
+    .feature-list li:last-child {
+      border-bottom: none;
+    }
+
+    .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 60px;
+      height: 34px;
+    }
+
+    .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #ccc;
+      transition: .4s;
+      border-radius: 34px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 26px;
+      width: 26px;
+      left: 4px;
+      bottom: 4px;
+      background-color: white;
+      transition: .4s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: #0080cc;
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(26px);
+    }
+
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .comparison-table th {
+      background: #f8fafc;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12">
+          <div>
+            <div class="text-xl font-black text-gray-900">SESMine 2.0</div>
+            <div class="text-xs text-gray-600 font-semibold">Next-Gen Mining Intelligence</div>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="text-gray-700 hover:text-gray-900 font-semibold">Home</a>
+          <a href="about.html" class="text-gray-700 hover:text-gray-900 font-semibold">About</a>
+          <a href="pricing.html" class="text-blue-600 font-semibold">Pricing</a>
+          <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-semibold">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient pt-32 pb-20 text-white">
+    <div class="max-w-7xl mx-auto px-6 text-center" data-aos="fade-up">
+      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full mb-6">
+        <i class="fas fa-tag"></i>
+        <span class="text-sm font-semibold">Transparent Pricing • No Hidden Fees</span>
+      </div>
+      <h1 class="text-6xl font-black mb-6 premium-heading">Choose Your Perfect Plan</h1>
+      <p class="text-xl text-white/90 max-w-3xl mx-auto mb-8">
+        Flexible pricing options for mining operations of all sizes. Start with a 30-day free trial.
+      </p>
+      
+      <!-- Billing Toggle -->
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <span class="text-lg font-semibold" id="monthlyLabel">Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="billingToggle">
+          <span class="slider"></span>
+        </label>
+        <span class="text-lg font-semibold" id="annualLabel">Annual <span class="text-green-400">(Save 20%)</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Cards -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-8 items-start">
+        <!-- Starter Plan -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-center mb-6">
+            <h3 class="text-2xl font-black text-gray-900 mb-2">Starter</h3>
+            <p class="text-gray-600 mb-4">Perfect for small operations</p>
+            <div class="mb-6">
+              <span class="text-5xl font-black text-gray-900">$499</span>
+              <span class="text-gray-600">/month</span>
+            </div>
+            <button class="btn-secondary">
+              Start Free Trial
+              <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+          <ul class="feature-list text-sm">
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Up to 5 users</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Basic AI Analytics</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Real-time Dashboard</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>IoT Integration (100 sensors)</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Email Support</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Mobile App Access</span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span>Basic Reporting</span>
+            </li>
+            <li>
+              <i class="fas fa-times-circle text-gray-400 mt-1"></i>
+              <span class="text-gray-400">Digital Twin</span>
+            </li>
+            <li>
+              <i class="fas fa-times-circle text-gray-400 mt-1"></i>
+              <span class="text-gray-400">Autonomous Operations</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Professional Plan (Featured) -->
+        <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="200">
+          <div class="featured-badge">
+            <i class="fas fa-star mr-1"></i>
+            Most Popular
+          </div>
+          <div class="text-center mb-6">
+            <h3 class="text-2xl font-black text-gray-900 mb-2">Professional</h3>
+            <p class="text-gray-600 mb-4">For growing mining operations</p>
+            <div class="mb-6">
+              <span class="text-5xl font-black text-blue-600">$1,499</span>
+              <span class="text-gray-600">/month</span>
+            </div>
+            <button class="btn-primary">
+              Start Free Trial
+              <i class="fas fa-rocket"></i>
+            </button>
+          </div>
+          <ul class="feature-list text-sm">
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Up to 25 users</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Advanced AI & ML</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Digital Twin Technology</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>IoT Integration (1,000 sensors)</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Predictive Maintenance</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>AR/VR Training Modules</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>24/7 Priority Support</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Advanced Analytics & BI</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>API Access</strong></span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-center mb-6">
+            <h3 class="text-2xl font-black text-gray-900 mb-2">Enterprise</h3>
+            <p class="text-gray-600 mb-4">For large-scale operations</p>
+            <div class="mb-6">
+              <span class="text-5xl font-black text-gray-900">Custom</span>
+            </div>
+            <button class="btn-secondary">
+              Contact Sales
+              <i class="fas fa-phone"></i>
+            </button>
+          </div>
+          <ul class="feature-list text-sm">
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Unlimited users</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Full AI Suite</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Autonomous Operations</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Unlimited IoT Sensors</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Blockchain Integration</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>ESG Carbon Tracking</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Dedicated Account Manager</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>Custom Integrations</strong></span>
+            </li>
+            <li>
+              <i class="fas fa-check-circle text-green-600 mt-1"></i>
+              <span><strong>On-premise Deployment</strong></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Comparison -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">Detailed Feature Comparison</h2>
+        <p class="text-xl text-gray-600">Compare all features across our plans</p>
+      </div>
+
+      <div class="overflow-x-auto" data-aos="fade-up">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th class="text-left">Feature</th>
+              <th class="text-center">Starter</th>
+              <th class="text-center">Professional</th>
+              <th class="text-center">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="font-semibold">Users</td>
+              <td class="text-center">Up to 5</td>
+              <td class="text-center">Up to 25</td>
+              <td class="text-center">Unlimited</td>
+            </tr>
+            <tr>
+              <td class="font-semibold">AI Analytics</td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Digital Twin</td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Autonomous Operations</td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">IoT Sensors</td>
+              <td class="text-center">100</td>
+              <td class="text-center">1,000</td>
+              <td class="text-center">Unlimited</td>
+            </tr>
+            <tr>
+              <td class="font-semibold">AR/VR Training</td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Blockchain</td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-times text-gray-400"></i></td>
+              <td class="text-center"><i class="fas fa-check text-green-600"></i></td>
+            </tr>
+            <tr>
+              <td class="font-semibold">Support</td>
+              <td class="text-center">Email</td>
+              <td class="text-center">24/7 Priority</td>
+              <td class="text-center">Dedicated Manager</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="space-y-6">
+        <div class="bg-white rounded-xl p-6 shadow-lg" data-aos="fade-up">
+          <h3 class="text-xl font-black text-gray-900 mb-3">
+            <i class="fas fa-question-circle text-blue-600 mr-2"></i>
+            Is there a free trial?
+          </h3>
+          <p class="text-gray-600">
+            Yes! We offer a 30-day free trial for all plans. No credit card required to start.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg" data-aos="fade-up">
+          <h3 class="text-xl font-black text-gray-900 mb-3">
+            <i class="fas fa-question-circle text-blue-600 mr-2"></i>
+            Can I upgrade or downgrade my plan?
+          </h3>
+          <p class="text-gray-600">
+            Absolutely! You can change your plan at any time. Upgrades take effect immediately, and downgrades at the end of your billing cycle.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg" data-aos="fade-up">
+          <h3 class="text-xl font-black text-gray-900 mb-3">
+            <i class="fas fa-question-circle text-blue-600 mr-2"></i>
+            What payment methods do you accept?
+          </h3>
+          <p class="text-gray-600">
+            We accept all major credit cards, bank transfers, and purchase orders for Enterprise customers.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 shadow-lg" data-aos="fade-up">
+          <h3 class="text-xl font-black text-gray-900 mb-3">
+            <i class="fas fa-question-circle text-blue-600 mr-2"></i>
+            Is my data secure?
+          </h3>
+          <p class="text-gray-600">
+            Yes! We're SOC 2 Type II and ISO 27001 certified. All data is encrypted in transit and at rest with enterprise-grade security.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-r from-blue-600 to-cyan-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center" data-aos="zoom-in">
+      <h2 class="text-5xl font-black mb-6 premium-heading">Ready to Transform Your Operations?</h2>
+      <p class="text-xl mb-8">Start your 30-day free trial today. No credit card required.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <button class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg">
+          <i class="fas fa-rocket mr-2"></i>
+          Start Free Trial
+        </button>
+        <button class="border-2 border-white text-white font-bold px-8 py-4 rounded-xl hover:bg-white hover:text-blue-600 transition-all text-lg" onclick="window.location.href='contact.html'">
+          <i class="fas fa-phone mr-2"></i>
+          Contact Sales
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12 mb-4">
+          <p class="text-gray-400">Next-generation mining intelligence platform.</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about.html" class="hover:text-white">About</a></li>
+            <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Legal</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="#" class="hover:text-white">Privacy</a></li>
+            <li><a href="#" class="hover:text-white">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+        <p>&copy; 2026 SESMine Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+    // Billing toggle
+    const toggle = document.getElementById('billingToggle');
+    toggle.addEventListener('change', function() {
+      // Add logic to update prices based on billing cycle
+      console.log('Billing cycle changed');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enterprise Solutions - SESMine | Complete Mining Management Platform</title>
+  <link rel="icon" type="image/png" href="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <style>
+    * { 
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, .premium-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(0, 51, 102, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #001a3d 0%, #003366 50%, #004d99 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .solution-card {
+      background: white;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 2px solid #e5e7eb;
+      transition: all 0.4s ease;
+      position: relative;
+    }
+
+    .solution-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #003366, #0080cc);
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+
+    .solution-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .solution-card:hover {
+      border-color: #0080cc;
+      box-shadow: 0 20px 60px rgba(0, 128, 204, 0.2);
+      transform: translateY(-10px);
+    }
+
+    .solution-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .solution-card:hover .solution-image {
+      transform: scale(1.05);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #003366 0%, #0080cc 100%);
+      color: white;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 40px rgba(0, 51, 102, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .icon-box {
+      width: 80px;
+      height: 80px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12">
+          <div>
+            <div class="text-xl font-black text-gray-900">SESMine 2.0</div>
+            <div class="text-xs text-gray-600 font-semibold">Next-Gen Mining Intelligence</div>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="index.html" class="text-gray-700 hover:text-gray-900 font-semibold">Home</a>
+          <a href="ai-solutions.html" class="text-gray-700 hover:text-gray-900 font-semibold">AI Solutions</a>
+          <a href="enterprise.html" class="text-blue-600 font-semibold">Enterprise</a>
+          <a href="industries.html" class="text-gray-700 hover:text-gray-900 font-semibold">Industries</a>
+          <a href="resources.html" class="text-gray-700 hover:text-gray-900 font-semibold">Resources</a>
+          <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-semibold">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient pt-32 pb-20 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full mb-6">
+            <i class="fas fa-building"></i>
+            <span class="text-sm font-semibold">Enterprise-Grade Mining Solutions</span>
+          </div>
+          <h1 class="text-6xl font-black mb-6 premium-heading">
+            Complete Mining
+            <span class="block bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+              Management Platform
+            </span>
+          </h1>
+          <p class="text-xl text-white/90 mb-8 leading-relaxed">
+            Integrated enterprise solutions covering engineering, economics, operations, ESG compliance, and safety management for large-scale mining operations.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button class="btn-primary text-lg">
+              <i class="fas fa-rocket"></i>
+              Request Enterprise Demo
+            </button>
+            <button class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg">
+              <i class="fas fa-phone"></i>
+              Talk to Sales
+            </button>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <img src="https://corporate.arcelormittal.com/media/bsup5odv/mmp_0111.jpg?anchor=center&mode=crop&width=700&height=394" alt="Enterprise Mining" class="rounded-2xl shadow-2xl">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enterprise Solutions Grid -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <div class="inline-flex items-center gap-2 bg-blue-50 text-blue-900 px-4 py-2 rounded-full mb-4 font-bold text-sm">
+          <i class="fas fa-briefcase"></i>
+          COMPREHENSIVE ENTERPRISE SUITE
+        </div>
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">
+          End-to-End Mining Solutions
+        </h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Integrated platform covering every aspect of mining operations
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Engineering Solutions -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://www.mining-technology.com/wp-content/uploads/sites/19/2021/02/Feature-Image-Leading-providers-of-autonomous-haulage-systems-AHS-to-the-mining-industry.jpg" alt="Engineering" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #003366, #0080cc);">
+              <i class="fas fa-drafting-compass text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">Engineering Solutions</h3>
+            <p class="text-gray-600 mb-4">
+              Advanced mine planning, resource modeling, geological analysis, and geotechnical design tools for optimal mine development.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>3D Mine Planning & Design</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Resource Modeling & Estimation</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Geological Database Management</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Geotechnical Analysis</span>
+              </li>
+            </ul>
+            <a href="enterprise-engineering.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Economic Analysis -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://www.mining-technology.com/wp-content/uploads/sites/19/2023/09/shutterstock_2180945479.jpg" alt="Economics" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #10b981, #059669);">
+              <i class="fas fa-chart-pie text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">Economic Analysis</h3>
+            <p class="text-gray-600 mb-4">
+              Comprehensive financial modeling, market intelligence, valuation tools, and risk analysis for informed decision-making.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>NPV & IRR Calculations</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Cost Estimation & Tracking</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Market Price Forecasting</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Sensitivity & Risk Analysis</span>
+              </li>
+            </ul>
+            <a href="enterprise-economics.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Operations Management -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://hexagon.com/-/media/project/one-web/master-site/altudo/l1247-specific-industry-segment/fleet-management.jpg?iar=0&hash=4D6E76D05221A64127871E4177C4F9FC" alt="Operations" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #8b5cf6, #6366f1);">
+              <i class="fas fa-cogs text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">Operations Management</h3>
+            <p class="text-gray-600 mb-4">
+              Real-time production tracking, quality control, inventory management, and process optimization for maximum efficiency.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Production Monitoring Dashboard</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Fleet Management System</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Quality Control & Assurance</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Inventory & Supply Chain</span>
+              </li>
+            </ul>
+            <a href="enterprise-operations.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- ESG & Sustainability -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://www.mining-technology.com/wp-content/uploads/sites/19/2023/11/shutterstock_2180945479-scaled.jpg" alt="ESG" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #14b8a6, #0d9488);">
+              <i class="fas fa-leaf text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">ESG & Sustainability</h3>
+            <p class="text-gray-600 mb-4">
+              Comprehensive ESG reporting, carbon tracking, water management, and automated compliance for sustainable mining.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Carbon Footprint Tracking</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Water & Energy Management</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Automated ESG Reporting</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Sustainability Scoring</span>
+              </li>
+            </ul>
+            <a href="enterprise-esg.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Safety & Compliance -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://www.imakerxr.com/wp-content/uploads/2025/07/iMakerXR-VR-Mine-Worker-Training.jpg" alt="Safety" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #ef4444, #dc2626);">
+              <i class="fas fa-shield-alt text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">Safety & Compliance</h3>
+            <p class="text-gray-600 mb-4">
+              AI-powered safety monitoring, incident management, compliance tracking, and automated reporting systems.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Real-time Safety Monitoring</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Incident Management System</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Compliance Automation</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Training & Certification</span>
+              </li>
+            </ul>
+            <a href="enterprise-safety.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Supply Chain -->
+        <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://www.mining-technology.com/wp-content/uploads/sites/19/2024/01/shutterstock_2387991833.jpg" alt="Supply Chain" class="solution-image">
+          <div class="p-6">
+            <div class="icon-box" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+              <i class="fas fa-truck text-4xl text-white"></i>
+            </div>
+            <h3 class="text-2xl font-black text-gray-900 mb-3">Supply Chain Management</h3>
+            <p class="text-gray-600 mb-4">
+              End-to-end supply chain visibility, procurement automation, vendor management, and logistics optimization.
+            </p>
+            <ul class="space-y-2 text-sm text-gray-700 mb-6">
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Procurement Automation</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Vendor Management Portal</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Logistics Optimization</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <i class="fas fa-check-circle text-green-600"></i>
+                <span>Blockchain Traceability</span>
+              </li>
+            </ul>
+            <a href="enterprise-supply-chain.html" class="text-blue-600 font-bold hover:text-blue-700 inline-flex items-center gap-2">
+              Learn More
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Integration Partners -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">
+          Seamless Integration with Leading Platforms
+        </h2>
+        <p class="text-xl text-gray-600">Connect with your existing enterprise systems</p>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-24 h-24 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-database text-5xl text-white"></i>
+          </div>
+          <h3 class="text-xl font-black text-gray-900 mb-2">SAP ERP</h3>
+          <p class="text-gray-600 text-sm">Full integration support</p>
+        </div>
+
+        <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-24 h-24 bg-gradient-to-br from-green-500 to-green-700 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-cloud text-5xl text-white"></i>
+          </div>
+          <h3 class="text-xl font-black text-gray-900 mb-2">Oracle Cloud</h3>
+          <p class="text-gray-600 text-sm">Native cloud integration</p>
+        </div>
+
+        <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-24 h-24 bg-gradient-to-br from-purple-500 to-purple-700 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-project-diagram text-5xl text-white"></i>
+          </div>
+          <h3 class="text-xl font-black text-gray-900 mb-2">Microsoft Dynamics</h3>
+          <p class="text-gray-600 text-sm">Seamless connectivity</p>
+        </div>
+
+        <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+          <div class="w-24 h-24 bg-gradient-to-br from-red-500 to-red-700 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <i class="fas fa-code-branch text-5xl text-white"></i>
+          </div>
+          <h3 class="text-xl font-black text-gray-900 mb-2">Custom APIs</h3>
+          <p class="text-gray-600 text-sm">RESTful API access</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-r from-blue-600 to-cyan-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center" data-aos="zoom-in">
+      <h2 class="text-5xl font-black mb-6 premium-heading">Ready for Enterprise Transformation?</h2>
+      <p class="text-xl mb-8">Schedule a personalized demo with our enterprise solutions team</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <button class="bg-white text-blue-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg">
+          <i class="fas fa-calendar-alt mr-2"></i>
+          Schedule Enterprise Demo
+        </button>
+        <button class="border-2 border-white text-white font-bold px-8 py-4 rounded-xl hover:bg-white hover:text-blue-600 transition-all text-lg" onclick="window.location.href='contact.html'">
+          <i class="fas fa-phone mr-2"></i>
+          Talk to Enterprise Sales
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-8 mb-12">
+        <div class="md:col-span-2">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12 mb-4">
+          <p class="text-gray-400">Enterprise-grade mining intelligence platform.</p>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Enterprise</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="enterprise-engineering.html" class="hover:text-white">Engineering</a></li>
+            <li><a href="enterprise-economics.html" class="hover:text-white">Economics</a></li>
+            <li><a href="enterprise-operations.html" class="hover:text-white">Operations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm text-gray-400">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about.html" class="hover:text-white">About</a></li>
+            <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+        <p>&copy; 2026 SESMine Corporation. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>

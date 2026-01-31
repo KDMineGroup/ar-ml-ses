@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Vision AI - SESMine | Safety & Quality Monitoring</title>
+  <link rel="icon" type="image/png" href="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <style>
+    * { 
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    
+    h1, h2, h3, .premium-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(20px);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-gradient {
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 50%, #8b5cf6 100%);
+    }
+
+    .feature-box {
+      background: white;
+      border-radius: 20px;
+      padding: 2rem;
+      border: 2px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+
+    .feature-box:hover {
+      border-color: #8b5cf6;
+      box-shadow: 0 20px 60px rgba(139, 92, 246, 0.15);
+      transform: translateY(-5px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 100%);
+      color: white;
+      font-weight: 700;
+      padding: 1rem 2.5rem;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 40px rgba(91, 33, 182, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .use-case-card {
+      background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+      border-radius: 20px;
+      padding: 2rem;
+      border: 2px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+
+    .use-case-card:hover {
+      border-color: #8b5cf6;
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="max-w-7xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12">
+          <div>
+            <div class="text-xl font-black text-gray-900">SESMine 2.0</div>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-6">
+          <a href="ai-solutions.html" class="text-purple-600 font-semibold">← Back to AI Solutions</a>
+          <a href="contact.html" class="text-gray-700 hover:text-gray-900 font-semibold">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient pt-32 pb-20 text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-4 py-2 rounded-full mb-6">
+            <i class="fas fa-eye"></i>
+            <span class="text-sm font-semibold">AI-Powered Computer Vision</span>
+          </div>
+          <h1 class="text-6xl font-black mb-6 premium-heading">
+            See Everything,
+            <span class="block bg-gradient-to-r from-purple-200 to-pink-200 bg-clip-text text-transparent">
+              Miss Nothing
+            </span>
+          </h1>
+          <p class="text-xl text-white/90 mb-8">
+            Advanced computer vision AI for real-time safety monitoring, PPE compliance, hazard detection, and quality control across your mining operations.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button class="btn-primary text-lg">
+              <i class="fas fa-rocket"></i>
+              Request Demo
+            </button>
+            <button class="bg-white text-purple-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg">
+              <i class="fas fa-play-circle"></i>
+              Watch Video
+            </button>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <img src="https://blogs.nvidia.com/wp-content/uploads/2022/11/skycatch.jpg" alt="Computer Vision AI" class="rounded-2xl shadow-2xl">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Features -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">Computer Vision Capabilities</h2>
+        <p class="text-xl text-gray-600">AI-powered visual intelligence for mining operations</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-hard-hat text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">PPE Compliance Detection</h3>
+          <p class="text-gray-600 mb-4">
+            Automatically detect and alert when workers are not wearing required safety equipment including helmets, vests, gloves, and boots.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Real-time detection (30 FPS)</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>99.2% accuracy rate</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Instant alerts & reporting</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-red-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-exclamation-triangle text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Hazard Identification</h3>
+          <p class="text-gray-600 mb-4">
+            Detect potential hazards including ground instability, equipment malfunctions, unauthorized access, and dangerous proximity alerts.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Multi-hazard detection</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Predictive risk scoring</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Automated incident logging</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-gem text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Ore Quality Analysis</h3>
+          <p class="text-gray-600 mb-4">
+            Visual analysis of ore quality, grade estimation, and contamination detection using advanced image processing algorithms.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Grade prediction AI</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Contamination detection</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Real-time quality scoring</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="100">
+          <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-truck text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Vehicle & Equipment Tracking</h3>
+          <p class="text-gray-600 mb-4">
+            Track and monitor all vehicles and equipment movements, detect unauthorized access, and optimize traffic flow.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>License plate recognition</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Equipment ID tracking</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Traffic pattern analysis</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="200">
+          <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-users text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Personnel Monitoring</h3>
+          <p class="text-gray-600 mb-4">
+            Monitor worker locations, detect fatigue, identify unsafe behaviors, and ensure proper social distancing compliance.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Fatigue detection AI</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Behavior analysis</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Headcount tracking</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="feature-box" data-aos="fade-up" data-aos-delay="300">
+          <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-pink-700 rounded-2xl flex items-center justify-center mb-6">
+            <i class="fas fa-mountain text-3xl text-white"></i>
+          </div>
+          <h3 class="text-2xl font-black text-gray-900 mb-4">Geotechnical Monitoring</h3>
+          <p class="text-gray-600 mb-4">
+            Visual inspection of pit walls, slope stability analysis, crack detection, and ground movement monitoring.
+          </p>
+          <ul class="space-y-2 text-sm text-gray-700">
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Crack detection & tracking</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>Slope stability analysis</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i class="fas fa-check-circle text-green-600"></i>
+              <span>3D surface mapping</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">Real-World Use Cases</h2>
+        <p class="text-xl text-gray-600">How mining companies use computer vision AI</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="use-case-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-shield-alt text-2xl text-purple-600"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-black text-gray-900 mb-3">Safety Compliance - Rio Tinto</h3>
+              <p class="text-gray-600 mb-4">
+                Deployed 500+ cameras across operations to monitor PPE compliance, reducing safety incidents by 65% in first year.
+              </p>
+              <div class="flex items-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-arrow-down text-green-600"></i>
+                  <span class="font-bold text-green-600">65% Fewer Incidents</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-dollar-sign text-blue-600"></i>
+                  <span class="font-bold text-blue-600">$2.5M Saved</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="use-case-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-gem text-2xl text-blue-600"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-black text-gray-900 mb-3">Quality Control - Barrick Gold</h3>
+              <p class="text-gray-600 mb-4">
+                Automated ore quality analysis at conveyor belts, improving grade control accuracy by 40% and reducing waste.
+              </p>
+              <div class="flex items-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-arrow-up text-green-600"></i>
+                  <span class="font-bold text-green-600">40% Better Accuracy</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-clock text-orange-600"></i>
+                  <span class="font-bold text-orange-600">24/7 Monitoring</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="use-case-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-exclamation-triangle text-2xl text-red-600"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-black text-gray-900 mb-3">Hazard Detection - BHP</h3>
+              <p class="text-gray-600 mb-4">
+                AI-powered hazard identification system detecting ground instability, equipment issues, and unsafe conditions in real-time.
+              </p>
+              <div class="flex items-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-bell text-purple-600"></i>
+                  <span class="font-bold text-purple-600">1,200+ Alerts/Day</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-check text-green-600"></i>
+                  <span class="font-bold text-green-600">99% Accuracy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="use-case-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center flex-shrink-0">
+              <i class="fas fa-truck text-2xl text-green-600"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-black text-gray-900 mb-3">Fleet Optimization - Vale</h3>
+              <p class="text-gray-600 mb-4">
+                Computer vision tracking of 300+ vehicles optimizing traffic flow, reducing congestion, and improving cycle times by 22%.
+              </p>
+              <div class="flex items-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-tachometer-alt text-blue-600"></i>
+                  <span class="font-bold text-blue-600">22% Faster Cycles</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <i class="fas fa-chart-line text-green-600"></i>
+                  <span class="font-bold text-green-600">15% More Output</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Specs -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-5xl font-black text-gray-900 mb-6 premium-heading">Technical Specifications</h2>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center bg-white rounded-2xl p-6 border-2 border-gray-200" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-4xl font-black text-purple-600 mb-2">30 FPS</div>
+          <div class="text-sm text-gray-600">Processing Speed</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 border-2 border-gray-200" data-aos="fade-up" data-aos-delay="200">
+          <div class="text-4xl font-black text-purple-600 mb-2">99.2%</div>
+          <div class="text-sm text-gray-600">Detection Accuracy</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 border-2 border-gray-200" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-4xl font-black text-purple-600 mb-2">&lt;100ms</div>
+          <div class="text-sm text-gray-600">Response Time</div>
+        </div>
+        <div class="text-center bg-white rounded-2xl p-6 border-2 border-gray-200" data-aos="fade-up" data-aos-delay="400">
+          <div class="text-4xl font-black text-purple-600 mb-2">24/7</div>
+          <div class="text-sm text-gray-600">Continuous Operation</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-r from-purple-600 to-pink-600 text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center" data-aos="zoom-in">
+      <h2 class="text-5xl font-black mb-6 premium-heading">Ready to See Better?</h2>
+      <p class="text-xl mb-8">Deploy computer vision AI across your mining operations</p>
+      <button class="bg-white text-purple-600 font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-all text-lg">
+        <i class="fas fa-calendar-alt mr-2"></i>
+        Schedule Demo
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-16">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <img src="https://cdn.grapesjs.com/workspaces/cmivl7m5v1t2tgj5kw0x6pzxu/assets/8b119d9c-7c03-4ca6-8d65-61364ee98471__image-07-01-2026-at-02.49-photoroom.png" alt="SESMine" class="h-12 mx-auto mb-4">
+      <p class="text-gray-400">&copy; 2026 SESMine Corporation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+</body>
+</html>
